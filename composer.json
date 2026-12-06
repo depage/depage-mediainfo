@@ -1,0 +1,56 @@
+{
+    "name": "depage/mediainfo",
+    "description": "depage-mediainfo reads metadata from images, audio and video files and analyzes media urls.",
+    "type": "library",
+    "keywords": [
+        "media",
+        "mediainfo",
+        "exif",
+        "iptc",
+        "url"
+    ],
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    },
+
+    "require": {
+        "ext-mbstring": "*",
+        "php": ">=8.3"
+    },
+    "require-dev": {
+        "php-cs-fixer/shim": "^3.86",
+        "squizlabs/php_codesniffer": "^3.13",
+        "phpcompatibility/php-compatibility": "^9.3.5",
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+        "phpunit/phpunit": "^12.5"
+    },
+    "suggest": {
+        "depage/cache": "Caches the mediainfo results for media files, which take the longest to read",
+        "ext-exif": "Reads exif data from images",
+        "ext-ffprobe": "Reads the stream information of audio and video files"
+    },
+    "autoload": {
+        "psr-4": {
+            "Depage\\MediaInfo\\": ""
+        }
+    },
+    "support": {
+        "email": "info@depage.net",
+        "source": "https://github.com/depage/depage-mediainfo",
+        "issues": "https://github.com/depage/depage-mediainfo/issues"
+    },
+    "time": "2026-12-06",
+    "license": [
+        "MIT",
+        "GPL-2.0"
+    ],
+    "authors": [
+        {
+            "name": "Frank Hellenkamp",
+            "homepage": "http://depage.net",
+            "role": "Developer"
+        }
+    ]
+}
